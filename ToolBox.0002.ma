@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: ToolBox.0002.ma
-//Last modified: Sun, Aug 30, 2026 07:49:02 PM
+//Last modified: Sun, Aug 30, 2026 07:52:06 PM
 //Codeset: 1252
 requires maya "2027";
 requires "stereoCamera" "10.0";
@@ -14,12 +14,12 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26200)";
-fileInfo "UUID" "4B0ADB54-488D-A68C-8101-F5846B3D22B0";
+fileInfo "UUID" "73561EAC-4F4C-92FC-90C8-4FA10680DA2B";
 createNode transform -s -n "persp";
 	rename -uid "8A08FA0A-4CE7-55B1-7F7F-7D85D322C545";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" -0.47153504259093498 0.84923018899488512 3.3936342723029616 ;
-	setAttr ".r" -type "double3" -10.880710464879876 -720.63847816227928 3.7274439493688291e-17 ;
+	setAttr ".t" -type "double3" -0.58344873675972386 0.25196646967168013 3.0578689141135165 ;
+	setAttr ".r" -type "double3" -0.080710465029697184 -725.0384781621558 -7.7951469761537766e-19 ;
 	setAttr ".s" -type "double3" 1 1 0.99999999999999978 ;
 	setAttr ".rp" -type "double3" 0 0 -2.8421709430404003e-16 ;
 	setAttr ".rpt" -type "double3" 9.1992631442468279e-17 -1.3203132810725786e-16 4.9942808789911515e-17 ;
@@ -32,7 +32,7 @@ createNode camera -s -n "perspShape" -p "persp";
 	setAttr ".ncp" 0.001;
 	setAttr ".fcp" 100000;
 	setAttr ".fd" 0.05;
-	setAttr ".coi" 3.4385839905217517;
+	setAttr ".coi" 3.1118027455630983;
 	setAttr ".ow" 0.1;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
@@ -26052,7 +26052,7 @@ createNode transform -n "group1";
 	setAttr ".s" -type "double3" 17.989373912934813 17.989373912934813 17.989373912934813 ;
 createNode transform -n "Hachet" -p "group1";
 	rename -uid "B9E85325-4810-FF27-B50C-97814DCA6FCF";
-	setAttr ".t" -type "double3" -0.12543410987039894 0.015206443112191936 -0.0021541900735107312 ;
+	setAttr ".t" -type "double3" -0.12543410987039894 0.015206443112191936 0 ;
 	setAttr ".s" -type "double3" 0.69160271469958989 0.69160271469958989 0.69160271469958989 ;
 	setAttr ".rp" -type "double3" 0.069013125896453864 0.00086559315240444465 0 ;
 	setAttr ".sp" -type "double3" 0.069013125896453864 0.00086559315240444465 0 ;
@@ -73377,7 +73377,8 @@ createNode mesh -n "Pipe_WrenchShape" -p "Pipe_Wrench";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
-	setAttr ".dr" 1;
+	setAttr ".dr" 3;
+	setAttr ".dsm" 2;
 createNode UsdDefaultSettings -n "UsdDefaultRenderSettings";
 	rename -uid "E03FCC60-4AA7-BE49-5AFA-D5A9D5961703";
 	setAttr ".srl" -type "string" "#usda 1.0\n(\n    renderSettingsPrimPath = \"/Render/SceneRenderSettings\"\n)\n\ndef Scope \"Render\"\n{\n    def RenderSettings \"SceneRenderSettings\"\n    {\n        custom string adskUsd:externalCamera = \"|persp\" (\n            displayName = \"External Camera\"\n        )\n        rel products = </Render/BeautyProduct>\n    }\n\n    def RenderVar \"color\"\n    {\n        uniform string sourceName = \"color\"\n    }\n\n    def RenderProduct \"BeautyProduct\"\n    {\n        rel orderedVars = </Render/color>\n        token productName = \"./default.png\"\n    }\n}\n\n";
